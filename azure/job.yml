@@ -1,0 +1,12 @@
+$schema: https://azuremlschemas.azureedge.net/latest/commandJob.schema.json
+code: ./src
+command: >-
+  python train_cloud.py --data ${{inputs.train_data}}
+inputs:
+  train_data:
+    type: uri_file
+    path: ../data/train.csv
+environment: azureml://registries/azureml/environments/sklearn-1.5/versions/56
+compute: azureml:oscar-cpu
+experiment_name: bike-sharing
+display_name: rf-bike-training
