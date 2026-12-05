@@ -14,7 +14,7 @@ spec:
     spec:
       containers:
         - name: bike-api
-          image: bike-api:1.0
+          image: bike-api:1.1
           imagePullPolicy: Never   # gebruik de lokale image, niet van internet
           ports:
             - containerPort: 8000
