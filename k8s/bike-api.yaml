@@ -15,7 +15,7 @@ spec:
       containers:
         - name: bike-api
           image: bike-api:1.1
-          imagePullPolicy: Never   # gebruik de lokale image, niet van internet
+          imagePullPolicy: Never 
           ports:
             - containerPort: 8000
           readinessProbe:          # Kubernetes stuurt pas verkeer als /health werkt
